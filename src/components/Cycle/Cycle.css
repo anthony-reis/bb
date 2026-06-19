@@ -1,0 +1,338 @@
+.cycle-page {
+  padding: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── TodayStudy ─────────────────────────────────── */
+.today-study {
+  background: linear-gradient(120deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  border: none;
+}
+
+.today-study-eyebrow {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.today-study-name {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.today-study-meta {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* ── CycleManager ─────────────────────────────────── */
+.cycle-manager {
+  padding: 22px;
+}
+
+.cycle-manager-header {
+  margin-bottom: 18px;
+}
+
+.cycle-manager-header h3 {
+  font-size: 17px;
+  margin-bottom: 2px;
+}
+
+.cycle-manager-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cycle-manager-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cycle-manager-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--card);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.cycle-manager-item.is-active {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.cycle-manager-item.is-inactive {
+  opacity: 0.55;
+}
+
+.cycle-manager-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cycle-position {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cycle-position--off {
+  background: var(--muted-lighter);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cycle-disc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cycle-disc-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cycle-disc-abbr {
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cycle-manager-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cycle-hours-field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.cycle-hours-input {
+  width: 46px;
+  padding: 5px 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  text-align: center;
+  transition: border-color 0.2s ease;
+}
+
+.cycle-hours-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.cycle-hours-unit {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Toggle switch */
+.cycle-toggle {
+  width: 42px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  transition: background 0.25s var(--ease-out);
+  flex-shrink: 0;
+}
+
+.cycle-toggle--on {
+  background: var(--primary);
+  justify-content: flex-end;
+}
+
+.cycle-toggle--off {
+  background: var(--muted-bg);
+  justify-content: flex-start;
+}
+
+.cycle-toggle-knob {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+  transition: transform 0.25s var(--ease-out);
+  pointer-events: none;
+}
+
+/* ── AgendaCalendar ───────────────────────────────── */
+.agenda-calendar {
+  padding: 22px;
+}
+
+.agenda-header {
+  margin-bottom: 18px;
+}
+
+.agenda-header h3 {
+  font-size: 17px;
+  margin-bottom: 2px;
+}
+
+.agenda-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.agenda-empty-msg {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.agenda-scroll {
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.agenda-grid {
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  background: var(--muted-lighter);
+  min-width: 500px;
+}
+
+.agenda-day-header {
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding: 6px 4px;
+  background: var(--muted-lighter);
+}
+
+.agenda-time {
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 600;
+  text-align: right;
+  padding: 0 6px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: var(--muted-lighter);
+  white-space: nowrap;
+}
+
+.agenda-cell {
+  border-radius: 6px;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.agenda-cell--empty {
+  background: var(--card);
+  opacity: 0.6;
+}
+
+.agenda-cell--study,
+.agenda-cell--other {
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  text-align: center;
+  cursor: default;
+}
+
+.agenda-cell-abbr {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+}
+
+.agenda-cell-label {
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  padding: 0 2px;
+}
+
+/* Legend */
+.agenda-legend {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.agenda-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  letter-spacing: 0.03em;
+}
+
+.agenda-legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}

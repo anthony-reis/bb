@@ -1,0 +1,235 @@
+/* ═══════════════════════════════════════════════════════
+   Header — Sticky top bar
+   ═══════════════════════════════════════════════════════ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(244, 243, 238, 0.82);
+  backdrop-filter: blur(14px) saturate(1.6);
+  -webkit-backdrop-filter: blur(14px) saturate(1.6);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  transition: box-shadow 0.3s ease;
+}
+
+.header-scrolled {
+  box-shadow: 0 1px 12px rgba(31, 30, 27, 0.06);
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  gap: 16px;
+}
+
+/* ── Left: Logo + Title ────────────────────────────── */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.header-logo {
+  width: 38px;
+  height: 38px;
+  background: var(--primary);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(47, 125, 91, 0.2);
+}
+
+.header-logo-text {
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  line-height: 1;
+}
+
+.header-title-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.header-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-subtitle {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* ── Right: Badges ─────────────────────────────────── */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ── Streak Badge ──────────────────────────────────── */
+.header-streak {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px 6px 10px;
+  background: var(--accent-light);
+  border-radius: var(--radius-pill);
+  cursor: default;
+  transition: transform 0.2s var(--ease-spring);
+}
+
+.header-streak:hover {
+  transform: scale(1.04);
+}
+
+.header-streak-flame {
+  display: flex;
+  animation: flamePulse 2s ease-in-out infinite;
+}
+
+.header-streak-count {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.header-streak-label {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+/* ── Level Badge ───────────────────────────────────── */
+.header-level {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 5px 14px 5px 5px;
+  background: var(--primary-light);
+  border-radius: var(--radius-pill);
+  cursor: default;
+  transition: transform 0.2s var(--ease-spring);
+}
+
+.header-level:hover {
+  transform: scale(1.04);
+}
+
+.header-level-ring {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.header-level-ring svg {
+  width: 34px;
+  height: 34px;
+  transform: rotate(-90deg);
+}
+
+.header-level-ring-bg {
+  fill: none;
+  stroke: var(--primary-glow);
+  stroke-width: 3;
+}
+
+.header-level-ring-fill {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s var(--ease-out);
+}
+
+.header-level-number {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--primary);
+  transform: rotate(0deg); /* counteract SVG rotation for text */
+}
+
+.header-level-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-level-label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.header-level-xp {
+  font-size: 11px;
+  color: var(--primary);
+  opacity: 0.7;
+  font-weight: 500;
+  line-height: 1.3;
+  font-family: var(--font-heading);
+}
+
+/* ── Responsive ────────────────────────────────────── */
+@media (max-width: 640px) {
+  .header {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    height: 56px;
+  }
+
+  .header-subtitle {
+    display: none;
+  }
+
+  .header-streak-label {
+    display: none;
+  }
+
+  .header-level-info {
+    display: none;
+  }
+
+  .header-level {
+    padding: 5px;
+  }
+
+  .header-streak {
+    padding: 6px 10px;
+  }
+}

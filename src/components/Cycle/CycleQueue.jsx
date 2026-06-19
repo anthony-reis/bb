@@ -1,0 +1,1 @@
+export default function CycleQueue({ cycleInfo }) { return <div className="card"><h3>Ciclo atual</h3>{cycleInfo?.queue.map((q,i) => <div key={i}>{q.discipline?.name} ({q.hours}h)</div>)}</div>; }

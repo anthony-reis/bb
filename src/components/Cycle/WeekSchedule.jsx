@@ -1,0 +1,1 @@
+export default function WeekSchedule({ schedule }) { return <div className="card"><h3>Rotina da semana</h3><div>Grid placeholder</div></div>; }

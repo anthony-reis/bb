@@ -1,0 +1,55 @@
+.modal-body { display: flex; flex-direction: column; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.form-group label { font-size: 14px; font-weight: 600; color: var(--text-secondary); }
+.form-row { display: flex; gap: 16px; }
+select, input { padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 15px; color: var(--text); background: var(--card); outline: none; transition: border-color 0.2s; width: 100%; }
+select:focus, input:focus { border-color: var(--primary); }
+
+/* ── LeituraModal ────────────────────────────── */
+.leitura-disc-label {
+  font-size: 12px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+
+.leitura-lesson-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.leitura-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.leitura-progress-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--muted-bg);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.leitura-progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: var(--radius-pill);
+  transition: width 0.4s var(--ease-out);
+}
+
+.leitura-pct {
+  font-size: 13px;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  color: var(--primary);
+  min-width: 38px;
+  text-align: right;
+}

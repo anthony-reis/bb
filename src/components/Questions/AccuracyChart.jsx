@@ -1,0 +1,1 @@
+export default function AccuracyChart({ weeklyData }) { return <div className="card"><h3>% de acerto no tempo</h3><div className="chart-placeholder">Chart</div></div>; }

@@ -1,0 +1,90 @@
+.evolution-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  flex: 1;
+  min-width: 0;
+}
+
+.evolution-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.evolution-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+.evolution-delta {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--success-light);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.evolution-delta.negative {
+  color: var(--danger);
+  background: var(--danger-light);
+}
+
+.evolution-big-number {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.evolution-chart-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.evolution-chart-wrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.evolution-gradient-area {
+  opacity: 0.18;
+}
+
+.evolution-line {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.evolution-dot {
+  fill: var(--primary);
+  stroke: var(--card);
+  stroke-width: 2;
+  transition: r 0.15s ease;
+}
+
+.evolution-dot:hover {
+  r: 6;
+}
+
+.evolution-label {
+  font-family: var(--font-body);
+  font-size: 10px;
+  fill: var(--muted-light);
+  text-anchor: middle;
+}

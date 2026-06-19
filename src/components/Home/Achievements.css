@@ -1,0 +1,102 @@
+.achievements-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.achievements-title {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 18px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
+  cursor: default;
+}
+
+.achievement-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.achievement-item.unlocked {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.achievement-item.locked {
+  background: var(--muted-lighter);
+  border: 1px solid transparent;
+}
+
+.achievement-icon-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.achievement-item.unlocked .achievement-icon-badge {
+  background: var(--success-light);
+  color: var(--primary);
+}
+
+.achievement-item.locked .achievement-icon-badge {
+  background: var(--muted-bg);
+  color: var(--muted-light);
+}
+
+.achievement-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.achievement-name {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.achievement-item.unlocked .achievement-name {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.achievement-item.locked .achievement-name {
+  font-weight: 500;
+  color: var(--muted-light);
+}
+
+.achievement-desc {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--muted-light);
+  line-height: 1.35;
+}
+
+@media (max-width: 520px) {
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}

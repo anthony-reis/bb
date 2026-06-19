@@ -1,0 +1,1 @@
+export default function DailyBars({ dailyData }) { return <div className="card"><h3>Questões por dia</h3><div className="chart-placeholder">Bars</div></div>; }
